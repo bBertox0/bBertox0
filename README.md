@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm bBertox0 👋
 
-<!--
-**bBertox0/bBertox0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student interested in machine learning and data-driven technologies.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning Python
+- 🤖 Exploring machine learning concepts, tools, and projects
+- 💻 Interested in building practical projects and improving my coding skills
+- 🎯 Goal: grow from foundational concepts to real-world machine learning applications
+
+## Learning goals
+
+- Strengthen Python fundamentals
+- Learn data analysis and visualization
+- Build a solid understanding of machine learning algorithms
+- Create and share useful projects
+
+Thanks for visiting my profile! 🚀
