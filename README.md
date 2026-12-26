@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ciao, sono bBertox0 👋
 
-<!--
-**bBertox0/bBertox0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sono uno studente di machine learning e sto iniziando a costruire il mio spazio su GitHub.
 
-Here are some ideas to get you started:
+## Cosa mi interessa
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Imparare come i modelli di machine learning vengono progettati e applicati
+- Esplorare progetti pratici e condividere il mio percorso
+- Crescere attraverso la sperimentazione e la collaborazione
+
+## Qui troverai
+
+In questo profilo raccoglierò i progetti e gli esperimenti che realizzerò mentre studio. È un percorso in evoluzione: ogni passo è un'occasione per imparare qualcosa di nuovo.
+
+Se anche tu ti interessi di machine learning, sentiti libero di dare un'occhiata ai miei repository!
